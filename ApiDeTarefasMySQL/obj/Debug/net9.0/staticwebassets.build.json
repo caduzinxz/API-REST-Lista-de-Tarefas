@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "V0v1LRetVQ7pJl80uYKrQ5ujfTr11L4oNk2UsOE/76M=",
+  "Source": "ApiDeTarefasMySQL",
+  "BasePath": "_content/ApiDeTarefasMySQL",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
