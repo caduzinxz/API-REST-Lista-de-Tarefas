@@ -11,3 +11,10 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+# Build results
+bin/
+obj/
+
+# Rider / JetBrains
+.idea/
+*.iml
